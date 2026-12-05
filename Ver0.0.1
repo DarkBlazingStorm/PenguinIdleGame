@@ -6,6 +6,19 @@ Let's make a game!
 Settings
 	background:https://raw.githubusercontent.com/DarkBlazingStorm/PenguinIdleGame/main/assets/winterBackground.png
 
+CSS
+#game {
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.penguinIcon {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
 Layout
 	use default
 
@@ -19,7 +32,7 @@ Buttons
 		icon:https://raw.githubusercontent.com/DarkBlazingStorm/PenguinIdleGame/main/assets/penguin.png
 		no text
 		class:bigButton hasFlares
-		icon class:shadowed
+		icon class:shadowed penguinIcon
 		tooltip origin:bottom
 		tooltip class:red
   
