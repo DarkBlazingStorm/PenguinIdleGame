@@ -1,0 +1,153 @@
+Let's make a game!
+  name:Penguin Clicker
+  by:Broken_Syntax
+  version:0.0.1
+  
+Settings
+	background:https://raw.githubusercontent.com/DarkBlazingStorm/PenguinIdleGame/main/assets/winterBackground.png
+
+CSS
+#game {
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.penguinIcon {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+Layout
+	use default
+
+Buttons
+	*penguinButton
+		name:Make a penguin
+		desc:Click this penguin to get more penguins!
+		on click:anim icon wobble
+		on click:yield 1 penguin
+		//on click:if (have goldenTouch and chance(1%)) yield 1 goldenFish
+		icon:https://raw.githubusercontent.com/DarkBlazingStorm/PenguinIdleGame/main/assets/penguin.png
+		no text
+		class:bigButton hasFlares
+		icon class:shadowed penguinIcon
+		tooltip origin:bottom
+		tooltip class:red
+  
+Resources
+  *penguin|penguins
+    name:Penguin|Penguins
+    desc:These are your penguins. Try to get as many as possible.
+    //icon:icons[0,0]
+    class:noBackground
+		show earned
+    
+  *goldenFish
+		name:Golden Fish
+		desc:These fish are made of pure gold. They are very rare and definitely not for eating.
+		//icon:icons[0,1]
+		class:noBackground
+		hidden when 0
+    
+Upgrades
+  *TEMPLATE
+		on click:anim glow
+
+  *krill
+    name:Krill
+    desc:These small creatures might not look too tasty but for penguins they're all the rage.
+    cost:100 penguins
+		passive:increase penguin yield of penguinButton by 1
+		req:10 penguins:earned
+ 
+  *biggerBeaks
+    name:Bigger Beaks
+    desc:The bigger the beak the bigger the catch.
+
+  
+
+Buildings
+	*TEMPLATE
+		on click:anim glow
+		
+	*nest|nests
+		name:Penguin nest|Penguin nests
+		desc:There's nothing like a bowl of sticks to keep a little penguin safe.<//><b>Effect:</b><.>Produces 1 penguin every 10 seconds.
+		//icon:icons[3,0]
+		cost:15 penguins
+		on tick:yield 0.1 penguins
+		unlocked
+
+  *cave|caves
+    name:Cave|Caves
+    desc:Domes of rock, perfect for a family of penguins. Just avoid the ones with polar bears.<//><b>Effect:</b><.>Produces 1 rabbit every 2 seconds.
+    cost:100 penguins
+		on tick:yield 0.5 penguins
+		req:100 penguins:earned
+    
+  *igloo|igloos
+    name:Igloo|Igloos
+		desc:The bricks are made of pure ice. It's often wondered how the roof doesn't fall down.<//><b>Effect:</b><.>Produces 5 penguins per second.
+    cost:600 penguins
+		on tick:yield 5 penguins
+		req:600 penguins:earned
+    
+  *floe|floes
+    name:Ice floe|Ice floes
+    desc:There's plenty of room on these. . . but no much else.<//><b>Effect:</b><.>Produces 12 penguins per second.
+    cost:4000 penguins
+		on tick:yield 12 penguins
+		req:4000 penguins:earned
+
+  *berg|bergs
+    name:Iceberg|Icebergs
+    desc:A great big mountain of ice in which many penguins live.<//><b>Effect:</b><.>Produces 90 penguins per second.
+    cost:20000 penguins
+		on tick:yield 90 penguins
+		req:20000 penguins:earned
+
+  *village|villages
+    name:Snowy Village|Snowy Villages
+    desc:Quaint little houses topped with snow.<//><b>Effect:</b><.>Produces 300 penguins per second.
+    cost:200000 penguins, 1 goldenFish
+		on tick:yield 300 penguins
+		req:200000 penguins:earned
+    
+  *plant|plants
+    name:Nuclear power plant|Nuclear power plants
+    desc:Spontaneous collisions of atoms sometimes creates a penguin. It happens more often then you might think.<//><b>Effect:</b><.>Produces 1000 penguins per second.
+    cost:3000000 penguins, 4 goldenFish
+		on tick:yield 1000 penguins
+		req:3000000 penguins:earned
+
+  *beach|beaches
+    name:Beach|Beaches
+    desc:The line between land and sea gets blurry sometimes.<//><b>Effect:</b><.>Produces 4000 penguins per second.
+    on tick:yield 4000 penguins
+		//on tick:if (have fishing) yield 0.01 goldenFish
+		req:70000000 penguins:earned
+
+  *palace|palaces
+    name:Palace|Palaces
+    desc:Grand buildings fit for a king! Or in the penguins case, an emperor and it's subjects.
+
+  *city|cities
+    name:City|Cities
+    desc:Bustling metroplolises full of hardworking penguins.
+
+  *antarctica|antarcticas
+    name:Antarctica|Antarcticas
+    desc:Barren frozen lands that stretch as far as the eye can see.
+
+  *wormhole|wormholes
+    name:Wormhole|Wormholes
+    desc:These space oddities transport penguins from all over the universe to Earth.
+
+  *moon
+    name:The Moon
+    desc:It's tough to say how they got here but they made it their home.
+    
+
+    
