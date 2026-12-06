@@ -5,7 +5,7 @@ Let's make a game!
   
 Settings
 	background:https://raw.githubusercontent.com/DarkBlazingStorm/PenguinIdleGame/main/assets/winterBackground.png
-
+	spritesheet:icons, 48 by 48, https://raw.githubusercontent.com/DarkBlazingStorm/PenguinIdleGame/main/assets/penguinSpriteSheet.png
 CSS
 #game {
     background-size: cover;
@@ -40,7 +40,7 @@ Resources
   *penguin|penguins
     name:Penguin|Penguins
     desc:These are your penguins. Try to get as many as possible.
-    //icon:icons[0,0]
+    icon:icons[0,0]
     class:noBackground
 		show earned
     
