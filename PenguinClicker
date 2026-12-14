@@ -61,11 +61,42 @@ Upgrades
     cost:100 penguins
 		passive:increase penguin yield of penguinButton by 1
 		req:10 penguins:earned
+
+  *squid
+	name:Squid
+	desc:The tentacles are good fried and the ink is good for writing.
+
+  *jellyfish
+	name:Jellyfish
+	desc:Tons of tentacles tickling tremendously.
+
+  *anchovy
+	name:Anchovy
+	desc:These fish are small and fast like darts.
+
+  *crab
+	name:Crab
+	dasc:Sideways moving creatures with sharp pincers and a tough shell.
+
+  *widerWings
+	name:Wider Wings
+	desc:The latest and greatest wing design is here! Flight not included.
  
   *biggerBeaks
     name:Bigger Beaks
     desc:The bigger the beak the bigger the catch.
 
+  *neaterTuxedos 
+	name:Neater Tuxedos
+	desc:There’s a junction for these somewhere in Alabama I think.
+
+  *flappityFlippers
+	name:Flappity Flippers
+	desc:Keep it family friendly people.
+
+  *crosswordPuzzles
+	name:Crossword Puzzles
+	desc:Penguins do them too, just not very well.
   
 
 Buildings
@@ -89,14 +120,14 @@ Buildings
     
   *igloo|igloos
     name:Igloo|Igloos
-		desc:The bricks are made of pure ice. It's often wondered how the roof doesn't fall down.<//><b>Effect:</b><.>Produces 5 penguins per second.
+		desc:The bricks are made of pure ice. It's often wondered how the roof doesn't fall in.<//><b>Effect:</b><.>Produces 5 penguins per second.
     cost:600 penguins
 		on tick:yield 5 penguins
 		req:600 penguins:earned
     
   *floe|floes
     name:Ice floe|Ice floes
-    desc:There's plenty of room on these. . . but no much else.<//><b>Effect:</b><.>Produces 12 penguins per second.
+    desc:There's plenty of room on these. . . but not much else.<//><b>Effect:</b><.>Produces 12 penguins per second.
     cost:4000 penguins
 		on tick:yield 12 penguins
 		req:4000 penguins:earned
@@ -148,6 +179,71 @@ Buildings
   *moon
     name:The Moon
     desc:It's tough to say how they got here but they made it their home.
-    
 
-    
+Achievements
+	*TEMPLATE
+		on click:anim glow
+		
+	*PenguinAchiev1
+		name:The start of something great.
+		desc:Have <b>1</b> Penguin.
+		req:1 Penguin
+		icon:icons[2,4] icons[0,2] icons[0,6]
+	*PenguinAchiev2
+		name:One flipper after the other.
+		desc:Have <b>1000</b> Penguins.
+		req:1000 Penguins
+		icon:icons[2,4] icons[0,3] icons[0,6]
+	*PenguinAchiev3
+		name:You're really waddling now.
+		desc:Have <b>1000000</b> Penguins.
+		req:10000000 Penguins
+		icon:icons[2,4] icons[0,4] icons[0,6]
+		
+	*clickAchiev1
+		name:That tickles
+		desc:Click the Penguin <b>10</b> times.
+		req:10 PenguinButton clicks
+		icon:icons[2,2] icons[0,2] icons[0,6]
+	*clickAchiev2
+		name:Slap me, slap me again.
+		desc:Click the Penguin <b>100</b> times.
+		req:100 PenguinButton clicks
+		icon:icons[2,2] icons[0,3] icons[0,6]
+	*clickAchiev3
+		name:You're cruising for a bruising, dude
+		desc:Click the Penguin <b>2000</b> times.
+		req:2000 PenguinButton clicks
+		icon:icons[2,2] icons[0,4] icons[0,6]
+		
+	*PenguinPsAchiev1
+		name:Getting going now
+		desc:Produce <b>10</b> Penguins per second.
+		req:10 Penguins per second
+		icon:icons[2,3] icons[0,2] icons[0,6]
+	*PenguinPsAchiev2
+		name:Rapidly Rapidly (get on the beers)
+		desc:Produce <b>1000</b> Penguins per second.
+		req:1000 Penguins per second
+		icon:icons[2,3] icons[0,3] icons[0,6]
+	*PenguinPsAchiev3
+		name:They're multipying!
+		desc:Produce <b>100000</b> Penguins per second.
+		req:100000 Penguins per second
+		icon:icons[2,3] icons[0,4] icons[0,6]
+		
+	*fishAchiev1
+		name:Where did that come from?
+		desc:Have <b>1</b> golden fish.
+		req:1 goldenCarrot
+		icon:icons[0,1] icons[0,2]
+	*fishAchiev2
+		name:Sink or swim. These definitly sink.
+		desc:Have <b>100</b> golden fish.
+		req:100 goldenCarrot
+		icon:icons[0,1] icons[0,3]
+	*fishAchiev3
+		name:Still not for penguin consumption.
+		desc:Have <b>1000</b> golden fish.
+		req:1000 goldenCarrot
+		icon:icons[0,1] icons[0,4]
